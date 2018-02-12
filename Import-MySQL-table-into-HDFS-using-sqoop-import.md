@@ -33,13 +33,13 @@ I am using `retail_db` data provided by cloudera for my testing purpose.  <br>
 
 ``` 
 sqoop import \
-		connect "jdbc:mysql://ms.beercafeguy.com:3306/retail_db" \
-		username "sqoopuser" \
-		password "sqoop" \
-		driver "com.mysql.jdbc.Driver" \
-		table customers \
-		num-mappers 2 \
-		target-dir "/user/hchandra/data/retail_db/customers_text" 
+	connect "jdbc:mysql://ms.beercafeguy.com:3306/retail_db" \
+	username "sqoopuser" \
+	password "sqoop" \
+	driver "com.mysql.jdbc.Driver" \
+	table customers \
+	num-mappers 2 \
+	target-dir "/user/hchandra/data/retail_db/customers_text" 
 ```
 		
 		  
