@@ -1,0 +1,1 @@
+![sqoop](https://mapr.com/blog/key-tips-managing-passwords-sqoop/assets/sqoop-logo-400.png)
