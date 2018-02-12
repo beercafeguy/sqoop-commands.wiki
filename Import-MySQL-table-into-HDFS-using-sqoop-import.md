@@ -29,5 +29,16 @@ For other options, we can use `sqoop import --help` <br>
 Now lets write our first sqoop command to import data from a table `customers` in `retail_db` in MySQL.
 I am using `retail_db` data provided by cloudera for my testing purpose.  <br>
 
-  
+#### Command 
+
+``` sqoop import \
+		connect "jdbc:mysql://ms.beercafeguy.com:3306/retail_db" \
+		username "sqoopuser" \
+		password "sqoop" \
+		driver "com.mysql.jdbc.Driver" \
+		table customers \
+		num-mappers 2 \
+		target-dir "/user/hchandra/data/retail_db/customers_text" 
+		
+		  
  
