@@ -39,6 +39,7 @@ I am using `retail_db` data provided by cloudera for my testing purpose.  <br>
 		table customers \
 		num-mappers 2 \
 		target-dir "/user/hchandra/data/retail_db/customers_text" 
+```
 		
 		  
  
