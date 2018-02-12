@@ -31,7 +31,8 @@ I am using `retail_db` data provided by cloudera for my testing purpose.  <br>
 
 #### Command 
 
-``` sqoop import \
+``` 
+sqoop import \
 		connect "jdbc:mysql://ms.beercafeguy.com:3306/retail_db" \
 		username "sqoopuser" \
 		password "sqoop" \
