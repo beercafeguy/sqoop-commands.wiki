@@ -39,7 +39,7 @@ sqoop import \
 	driver "com.mysql.jdbc.Driver" \
 	table customers \
 	num-mappers 2 \
-	target-dir "/user/hchandra/data/retail_db/customers_text" 
+	target-dir "/user/beercafeguy/data/retail_db/customers_text" 
 ```
 		
 		  
