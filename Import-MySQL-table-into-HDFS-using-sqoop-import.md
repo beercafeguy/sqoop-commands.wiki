@@ -41,6 +41,18 @@ sqoop import \
 	num-mappers 2 \
 	target-dir "/user/beercafeguy/data/retail_db/customers_text" 
 ```
-		
+If I want to load the table again, above command will fail with and error `Output directory hdfs://user/beercafeguy/data/retail_db/customers_text already exists`. This is the default behavior of mapreduce. To resolve this either delete the HDFS directory manually beofre the job run or use `--delete-target-dir` which will delete the directory before running import job.
+
+```
+sqoop import \
+	--connect "jdbc:mysql://ms.beercafeguy.com:3306/retail_db" \
+	--username sqoopuser \
+	--driver "com.mysql.jdbc.Driver" \
+	--table "customers" \
+	--target-dir "/user/beercafeguy/data/retail_db/customers_text" \
+	--delete-target-dir \
+	-P
+```
+ 
 		  
  
