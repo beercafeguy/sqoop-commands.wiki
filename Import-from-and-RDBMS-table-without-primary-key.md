@@ -26,7 +26,7 @@ sqoop import \
 	--username sqoopuser \
 	--driver "com.mysql.jdbc.Driver" \
 	--table "customers_nopk" \
-	--target-dir "/user/hchandra/data/retail_db/customers_nopk_text" \
+	--target-dir "/user/beercafeguy/data/retail_db/customers_nopk_text" \
 	-P
 ```
 When I ran above command, I got following error. <br>
